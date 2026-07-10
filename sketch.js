@@ -1,5 +1,5 @@
 // Variable to hold our remote SQL database API endpoint
-let server = "https://tdb01.ruc.dk/tdb-api/?q=";
+let server = "......."; //(Private server)
 let personParticles = [];
 let posterParticles = [];
 
